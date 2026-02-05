@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Live Lens",
+  "description": "Real-time voice conversation with on-demand visual understanding using Gemini Live API function calling.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
